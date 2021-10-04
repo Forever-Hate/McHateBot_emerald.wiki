@@ -23,7 +23,7 @@
 ```
 注意:"雙引號"及"[]"和","缺一不可
 {
-  "ip": "jp.mcfallout.net",
+  "ip": "jp.mcfallout.net",        **輸入伺服器IP**
   "port": "25565",
   "username": "Minecraft帳號",
   "password": "Minecraft密碼",
