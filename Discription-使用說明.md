@@ -23,12 +23,12 @@
 ```
 注意:"雙引號"及"[]"和","缺一不可
 {
-  "ip": "jp.mcfallout.net",        **輸入伺服器IP**
-  "port": "25565",
-  "username": "Minecraft帳號",
-  "password": "Minecraft密碼",
-  "auth": "microsoft",
-  "whitelist": ["指令白名單ID"]
+  "ip": "jp.mcfallout.net",               伺服器IP:
+  "port": "25565",                        port:
+  "username": "Minecraft帳號",            Minecraft帳號:
+  "password": "Minecraft密碼",            Minecraft密碼:
+  "auth": "microsoft",                   驗證方式:還沒轉移帳號就填"mojang"
+  "whitelist": ["指令白名單ID"]           指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
 }
 ```
 [回首頁](https://github.com/Forever-Hate/McHateBot/wiki)
