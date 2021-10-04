@@ -4,5 +4,5 @@
 有任何bug或建議，歡迎使用github issue <br />
 或私訊DC:I-love-minecraft#2437
 
-此bot有開放原始碼
+此bot有開放[原始碼](https://github.com/Forever-Hate/McHateBot)<br />
 [回首頁](https://github.com/Forever-Hate/McHateBot/wiki)
