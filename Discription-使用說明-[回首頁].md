@@ -1,3 +1,1 @@
->1
->1
->1
+[回首頁](https://github.com/Forever-Hate/McHateBot/wiki)
