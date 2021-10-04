@@ -31,4 +31,7 @@
   "whitelist": ["指令白名單ID"]           指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
 }
 ```
+### settings.json:
+```
+```
 [回首頁](https://github.com/Forever-Hate/McHateBot/wiki)
