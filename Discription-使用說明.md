@@ -21,6 +21,14 @@
 ```
 ### config.json:
 ```
-
+注意:"雙引號"及"[]"和","缺一不可
+{
+  "ip": "jp.mcfallout.net",
+  "port": "25565",
+  "username": "Minecraft帳號",
+  "password": "Minecraft密碼",
+  "auth": "microsoft",
+  "whitelist": ["指令白名單ID"]
+}
 ```
 [回首頁](https://github.com/Forever-Hate/McHateBot/wiki)
