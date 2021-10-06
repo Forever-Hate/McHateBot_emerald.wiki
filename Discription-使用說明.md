@@ -1,7 +1,7 @@
 ### 操作說明:
 ```
 1.請先使用記事本軟體(notepad++或其他軟體)開啟[config.json]
-2.依照上面的指示依序填入對應的資料(記得要存檔)
+2.依照上面的指示依序填入對應的資料(如不會填寫，下面有詳細介紹，記得要存檔)
 3.開啟[McHateBot]
 ----------------(以下microsoft認證須看)-------------------
 4.第1次啟動時，會需要認證，所以請先前往https://www.microsoft.com/link並登入帳戶
@@ -28,12 +28,12 @@
 ```
 注意:"雙引號"及"[]"和","缺一不可
 {
-  "ip": "jp.mcfallout.net",               伺服器IP:
-  "port": "25565",                        port:
-  "username": "Minecraft帳號",            Minecraft帳號:
-  "password": "Minecraft密碼",            Minecraft密碼:
-  "auth": "microsoft",                   驗證方式:還沒轉移帳號就填"mojang"
-  "whitelist": ["指令白名單ID"]           指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
+  "ip": "jp.mcfallout.net",                 伺服器IP:
+  "port": "25565",                          port:
+  "username": "Minecraft帳號",               Minecraft帳號:請覆蓋(Minecraft帳號)字樣，並填入您的電子郵件
+  "password": "Minecraft密碼",               Minecraft密碼:請覆蓋(Minecraft密碼)字樣，並填入您的密碼
+  "auth": "microsoft",                      驗證方式:還沒轉移帳號就填"mojang"
+  "whitelist": ["指令白名單ID"]              指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
 }
 ```
 ### settings.json:
