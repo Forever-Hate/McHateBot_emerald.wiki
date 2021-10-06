@@ -18,6 +18,7 @@
 /tpahere <BotID>             將bot傳送至您的所在位置
 /m <BotID> <money/coin>      查詢bot目前持有金額
 /m <BotID> pay ID $          將bot身上的錢轉帳給指定ID
+/m <BotID> <payall/payAll>   將bot身上的所有錢轉帳給自己
 /m <BotID> start             開始存綠寶石
 /m <BotID> about             關於作者
 /m <BotID> help              獲取指令幫助
