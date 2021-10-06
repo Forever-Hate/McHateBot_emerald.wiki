@@ -36,6 +36,15 @@
   "auth": "microsoft",                      驗證方式:還沒轉移帳號就填"mojang"
   "whitelist": ["指令白名單ID"]              指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
 }
+如格式已經跑掉，請複製以下文字並覆蓋config.json裡的所有內容後，重新輸入
+{
+  "ip": "jp.mcfallout.net",                 
+  "port": "25565",                          
+  "username": "Minecraft帳號",               
+  "password": "Minecraft密碼",               
+  "auth": "microsoft",                      
+  "whitelist": ["指令白名單ID"]             
+}
 ```
 ### settings.json:
 ```
