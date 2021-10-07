@@ -48,6 +48,17 @@
 ```
 ### settings.json:
 ```
+{
+  "waiting_for_tp_delayTime": "10000",          等待TP的毫秒數(1000 = 1秒)
+  "waiting_for_transfer_delayTime": "10000",    等待轉帳的毫秒數(1000 = 1秒)
+  "store_emerald_cycle_delayTime": "3000"       存綠寶石的循環時間(1000 = 1秒)
+}
+如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入
+{
+  "waiting_for_tp_delayTime": "10000",          
+  "waiting_for_transfer_delayTime": "10000",    
+  "store_emerald_cycle_delayTime": "3000"       
+}
 ```
 ### 免責聲明:
 ```
