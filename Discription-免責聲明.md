@@ -4,6 +4,6 @@
 有任何bug或建議，歡迎使用github issue <br />
 或私訊DC:I-love-minecraft#2437
 
-此bot為[**開源bot**](https://github.com/Forever-Hate/McHateBot),歡迎提供意見<br />
+此bot為[**開源bot**](https://github.com/Forever-Hate/McHateBot_2),歡迎提供意見<br />
 
-[回首頁](https://github.com/Forever-Hate/McHateBot/wiki)
+[回首頁](https://github.com/Forever-Hate/McHateBot_2/wiki)
