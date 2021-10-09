@@ -25,6 +25,7 @@
 /m <BotID> <money/coin>      查詢bot目前持有金額
 /m <BotID> pay ID $          將bot身上的錢轉帳給指定ID
 /m <BotID> <payall/payAll>   將bot身上的所有錢轉帳給自己
+/m <BotID> cancelpay         取消下次的轉帳(僅限跨分流)
 /m <BotID> start             開始存綠寶石
 /m <BotID> about             關於作者
 /m <BotID> help              獲取指令幫助
@@ -59,8 +60,10 @@
   "waiting_for_transfer_delayTime": "10000",     等待轉帳的毫秒數(1000 = 1秒)
   "store_emerald_cycle_delayTime": "3000",       存綠寶石的循環時間(1000 = 1秒) 建議不要調太低，黑窗會報錯但還是可以正常運作
   "store_emerald_check_times": "10",             檢查是否有界伏盒，超過指定次數結束卸盒(建議不要調太低，可能會因為伺服器卡頓造成誤判)
-  "enable_payall_logs": true,                    是否紀錄轉帳全部的紀錄
-  "enable_pay_logs": true                        是否紀錄轉帳的紀錄         
+  "enable_payall_logs": true,                    是否紀錄轉帳全部金額的紀錄
+  "enable_pay_logs": true,                       是否紀錄轉帳金額的紀錄
+  "enable_trade_announcement": true,             是否啟用交易頻宣傳
+  "trade_content": "$XXX"                        訊息內容(記得打上[$])       
 }
 如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入
 {
@@ -69,7 +72,9 @@
   "store_emerald_cycle_delayTime": "3000",
   "store_emerald_check_times": "10",
   "enable_payall_logs": true,
-  "enable_pay_logs": true 
+  "enable_pay_logs": true,
+  "enable_trade_announcement": true,             
+  "trade_content": "$XXX"  
 }
 ```
 ### 免責聲明:
