@@ -58,14 +58,18 @@
   "waiting_for_tp_delayTime": "10000",           等待TP的毫秒數(1000 = 1秒)
   "waiting_for_transfer_delayTime": "10000",     等待轉帳的毫秒數(1000 = 1秒)
   "store_emerald_cycle_delayTime": "3000",       存綠寶石的循環時間(1000 = 1秒) 建議不要調太低，黑窗會報錯但還是可以正常運作
-  "store_emerald_check_times": "10"              檢查是否有界伏盒，超過指定次數結束卸盒(建議不要調太低，可能會因為伺服器卡頓造成誤判)                                 
+  "store_emerald_check_times": "10",             檢查是否有界伏盒，超過指定次數結束卸盒(建議不要調太低，可能會因為伺服器卡頓造成誤判)
+  "enable_payall_logs": true,                    是否紀錄轉帳全部的紀錄
+  "enable_pay_logs": true                        是否紀錄轉帳的紀錄         
 }
 如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入
 {
   "waiting_for_tp_delayTime": "10000",
   "waiting_for_transfer_delayTime": "10000",
   "store_emerald_cycle_delayTime": "3000",
-  "store_emerald_check_times": "10"
+  "store_emerald_check_times": "10",
+  "enable_payall_logs": true,
+  "enable_pay_logs": true 
 }
 ```
 ### 免責聲明:
