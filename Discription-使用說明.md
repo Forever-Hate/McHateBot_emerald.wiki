@@ -27,6 +27,7 @@
 /m <BotID> <payall/payAll>   將bot身上的所有錢轉帳給自己
 /m <BotID> cancelpay         取消下次的轉帳(僅限跨分流)
 /m <BotID> start             開始存綠寶石
+/m <BotID> throw             丟棄非綠寶石垃圾(請在非卸盒狀態使用，本人想盡辦法修復)
 /m <BotID> about             關於作者
 /m <BotID> help              獲取指令幫助
 /m <BotID> version           獲取當前版本號
