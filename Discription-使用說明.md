@@ -28,6 +28,7 @@
 /m <BotID> cancelpay         取消下次的轉帳(僅限跨分流)
 /m <BotID> start             開始存綠寶石
 /m <BotID> throw             丟棄非綠寶石垃圾(請在非卸盒狀態使用，本人想盡辦法修復)
+/m <BotID> cmd <文字或指令>   透過bot發送訊息或指令
 /m <BotID> about             關於作者
 /m <BotID> help              獲取指令幫助
 /m <BotID> version           獲取當前版本號
