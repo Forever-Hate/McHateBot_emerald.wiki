@@ -58,6 +58,8 @@
 ### settings.json:
 ```
 {
+  "forward_ID":"XXX",                            訊息轉發的ID
+  "forward_DC_ID:"XXX",                          當轉發的ID不在線上時會發的DC_ID
   "waiting_for_tp_delayTime": "10000",           等待TP的毫秒數(1000 = 1秒)
   "waiting_for_transfer_delayTime": "10000",     等待轉帳的毫秒數(1000 = 1秒)
   "store_emerald_cycle_delayTime": "3000",       存綠寶石的循環時間(1000 = 1秒) 建議不要調太低，黑窗會報錯但還是可以正常運作
@@ -69,6 +71,8 @@
 }
 如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入
 {
+  "forward_ID":"XXX",                           
+  "forward_DC_ID:"XXX", 
   "waiting_for_tp_delayTime": "10000",
   "waiting_for_transfer_delayTime": "10000",
   "store_emerald_cycle_delayTime": "3000",
@@ -86,6 +90,9 @@ A:如果您是使用windows，那您有可能開啟到黑窗的快速編輯功�
   1.對著黑窗最上面按右鍵->點選[內容]
   2.將編輯選項內的[快速編輯模式]與[插入模式]取消勾選
   3.關閉視窗後即可解決您的問題
+
+Q:我照著指示認證帳號，但是黑窗還是一直叫我認證帳號，怎麼辦?
+A:那您可以確認一下帳號是否為成人帳戶，如果
 ```
 
 ### 免責聲明:
