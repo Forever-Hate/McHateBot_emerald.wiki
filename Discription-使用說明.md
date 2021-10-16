@@ -29,7 +29,7 @@
 /m <BotID> start             開始存綠寶石
 /m <BotID> throw             丟棄非綠寶石垃圾(請在非卸盒狀態使用，本人想盡辦法修復)
 /m <BotID> cmd <文字或指令>   透過bot發送訊息或指令
-/m <BotID> switch            切換宣傳文字(預設宣傳第1種)目前不做記憶功能，之後考慮新增
+/m <BotID> switch            切換宣傳文字
 /m <BotID> about             關於作者
 /m <BotID> help              獲取指令幫助
 /m <BotID> version           獲取當前版本號
@@ -68,6 +68,8 @@
   "enable_payall_logs": true,                    是否紀錄轉帳全部金額的紀錄
   "enable_pay_logs": true,                       是否紀錄轉帳金額的紀錄
   "enable_trade_announcement": true,             是否啟用交易頻宣傳
+  "trade_announce_cycleTime": "605000",          宣傳間隔時間(1000 = 1秒)
+  "enable_trade_content_cycle": true,            是否啟用宣傳文字循環放送
   "trade_content": ["$XXX"]                      訊息內容(記得打上[$]) 
                                                  如需新增宣傳訊息，請輸入["訊息1","訊息2","訊息3"....]       
 }
@@ -81,7 +83,9 @@
   "store_emerald_check_times": "10",
   "enable_payall_logs": true,
   "enable_pay_logs": true,
-  "enable_trade_announcement": true,             
+  "enable_trade_announcement": true,
+  "trade_announce_cycleTime": "605000",          
+  "enable_trade_content_cycle": true,              
   "trade_content": ["$XXX"]  
 }
 ```
