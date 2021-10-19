@@ -70,6 +70,8 @@
   "enable_trade_announcement": true,             是否啟用交易頻宣傳
   "trade_announce_cycleTime": "605000",          宣傳間隔時間(1000 = 1秒)
   "enable_trade_content_cycle": true,            是否啟用宣傳文字循環放送
+  "content_skip_count": "1",                     第1則訊息隔幾次放送1次，如需正常循環，請設定為"1"
+                                                 使用前提:[開啟宣傳循環放送] 
   "trade_content": ["$XXX"]                      訊息內容(記得打上[$]) 
                                                  如需新增宣傳訊息，請輸入["訊息1","訊息2","訊息3"....]       
 }
@@ -85,7 +87,8 @@
   "enable_pay_logs": true,
   "enable_trade_announcement": true,
   "trade_announce_cycleTime": "605000",          
-  "enable_trade_content_cycle": true,              
+  "enable_trade_content_cycle": true,
+  "content_skip_count": "1",                                                                
   "trade_content": ["$XXX"]  
 }
 ```
