@@ -62,27 +62,45 @@
 ```
 {
   "forward_ID":"XXX",                            訊息轉發的ID
+
   "forward_DC_ID:"XXX",                          當轉發的ID不在線上時會發的DC_ID
+
   "waiting_for_tp_delayTime": 10000,             等待TP的毫秒數(1000 = 1秒)
+
   "waiting_for_transfer_delayTime": 10000,       等待轉帳的毫秒數(1000 = 1秒)
+
   "store_emerald_cycle_delayTime": 3000,         存綠寶石的循環時間(1000 = 1秒) 建議不要調太低，黑窗會報錯但還是可以正常運作
+
   "store_emerald_check_times": 10,               檢查是否有界伏盒，超過指定次數結束卸盒(建議不要調太低，可能會因為伺服器卡頓造成誤判)
+
   "enable_multiple_place_store": true,           是否啟用多點卸盒(開:true 關:false)
+
   "store_place": [""],                           卸盒地點(公傳)
-                                                 如需新增地點，請輸入["公傳1","公傳2","公傳3"....]       
+                                                 如需新增地點，請輸入["公傳1","公傳2","公傳3"....]
+                                                 (卸完盒自動前往下一地點，無法前往時，將會下一地點，以此類推...)
+       
   "enable_payall_logs": true,                    是否紀錄轉帳全部金額的紀錄(開:true 關:false)
+
   "enable_pay_logs": true,                       是否紀錄轉帳金額的紀錄(開:true 關:false)
+
   "enable_trade_announcement": true,             是否啟用交易頻宣傳(開:true 關:false)
+
   "trade_announce_cycleTime": "605000",          宣傳間隔時間(1000 = 1秒)
+
   "enable_trade_content_cycle": true,            是否啟用宣傳文字循環放送(開:true 關:false)
+
   "content_skip_count": "1",                     第1則訊息隔幾次放送1次，如需正常循環，請設定為"1"
                                                  使用前提:[開啟宣傳循環放送] 
+
   "trade_content": [""],                         訊息內容(記得打上[$]) 
                                                  如需新增宣傳訊息，請輸入["訊息1","訊息2","訊息3"....]
+
   "enable_afk_after_store": false,               是否啟用卸盒後去特定地點掛機(開:true 關:false)
+
   "afk_place": [""],                             掛機地點(公傳)
                                                  如需新增地點，請輸入["公傳1","公傳2","公傳3"....]
                                                  (第1地點無法前往時，將會前往第2地點，以此類推...)
+
   "clear_reply_id_delay_time": 600000            多久清除私訊回覆的ID(1000 = 1秒)
 }
 如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入
