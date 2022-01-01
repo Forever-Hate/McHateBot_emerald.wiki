@@ -27,8 +27,10 @@
 /m <BotID> <payall/payAll>   將bot身上的所有錢轉帳給自己
 /m <BotID> cancelpay         取消下次的轉帳(僅限跨分流)
 /m <BotID> start             開始存綠寶石
-/m <BotID> throw             丟棄非綠寶石垃圾(請在非卸盒狀態使用，本人想盡辦法修復)
+/m <BotID> stop              暫停存綠寶石
+/m <BotID> throw             丟棄非綠寶石垃圾
 /m <BotID> cmd <文字或指令>   透過bot發送訊息或指令
+/m <BotID> afk               使bot去特定公傳點掛機
 /m <BotID> switch            強制切換宣傳文字(將會破壞下一次完整循環)
 /m <BotID> about             關於作者
 /m <BotID> help              獲取指令幫助
