@@ -92,8 +92,8 @@
   "content_skip_count": "1",                     第1則訊息隔幾次放送1次，如需正常循環，請設定為"1"
                                                  使用前提:[開啟宣傳循環放送] 
 
-  "trade_content": [""],                         訊息內容(記得打上[$]) 
-                                                 如需新增宣傳訊息，請輸入["訊息1","訊息2","訊息3"....]
+  "trade_content": [["",""],["",""]],            訊息內容(記得打上[$]) 
+                                                 如需新增宣傳訊息，請輸入[["1-1","1-2"],["2-1","2-2"]......]
 
   "enable_afk_after_store": false,               是否啟用卸盒後去特定地點掛機(開:true 關:false)
 
@@ -119,7 +119,7 @@
   "trade_announce_cycleTime": 605000,
   "enable_trade_content_cycle": true,
   "content_skip_count": 1,
-  "trade_content": [""],
+  "trade_content": [["",""],["",""]],
   "enable_afk_after_store": false,
   "afk_place": [""],
   "clear_reply_id_delay_time": 600000
