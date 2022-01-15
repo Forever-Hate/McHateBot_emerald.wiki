@@ -41,12 +41,13 @@
 ```
 注意:"雙引號"及"[]"和","缺一不可
 {
-  "ip": "jp.mcfallout.net",                 伺服器IP:
-  "port": "25565",                          port:
+  "ip": "jp.mcfallout.net",                  伺服器IP:
+  "port": "25565",                           port:
   "username": "Minecraft帳號",               Minecraft帳號:請覆蓋(Minecraft帳號)字樣，並填入您的電子郵件
   "password": "Minecraft密碼",               Minecraft密碼:請覆蓋(Minecraft密碼)字樣，並填入您的密碼
   "auth": "microsoft",                      驗證方式:還沒轉移帳號就填"mojang"
-  "whitelist": ["指令白名單ID"]              指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
+  "whitelist": ["指令白名單ID"]              指令白名單:能夠發送指令的ID 
+                                            如需開給多人權限，請輸入["ID1","ID2","ID3"....]
 }
 如格式已經跑掉，請複製以下文字並覆蓋config.json裡的所有內容後，重新輸入
 {
@@ -75,7 +76,7 @@
 
   "enable_multiple_place_store": true,           是否啟用多點卸盒(開:true 關:false)
 
-  "store_place": [""],                           卸盒地點(公傳)
+  "store_place": [""],                           卸盒地點(請直接輸入公傳名稱)
                                                  如需新增地點，請輸入["公傳1","公傳2","公傳3"....]
                                                  (卸完盒自動前往下一地點，無法前往時，將會下一地點，以此類推...)
        
@@ -97,7 +98,7 @@
 
   "enable_afk_after_store": false,               是否啟用卸盒後去特定地點掛機(開:true 關:false)
 
-  "afk_place": [""],                             掛機地點(公傳)
+  "afk_place": [""],                             掛機地點(請直接輸入公傳名稱)
                                                  如需新增地點，請輸入["公傳1","公傳2","公傳3"....]
                                                  (第1地點無法前往時，將會前往第2地點，以此類推...)
 
