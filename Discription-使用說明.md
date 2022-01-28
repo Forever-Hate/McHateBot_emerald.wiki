@@ -30,8 +30,10 @@
 /m <BotID> stop              暫停存綠寶石
 /m <BotID> throw             丟棄非綠寶石垃圾
 /m <BotID> cmd <文字或指令>   透過bot發送訊息或指令
+
 /m <BotID> afk               使bot去特定公傳點掛機(支援礦車)[建議設置發車站]
                              (指令傳送後10秒後會去偵測半徑5格範圍裡的礦車)
+
 /m <BotID> switch            強制切換宣傳文字(將會破壞下一次完整循環)
 /m <BotID> about             關於作者
 /m <BotID> help              獲取指令幫助
