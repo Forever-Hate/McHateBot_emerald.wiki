@@ -142,6 +142,16 @@
   "bot_token": ""
 }
 ```
+### DC機器人使用說明:
+```
+此bot不能使用在任何商業用途上，否則未來將不再繼續更新。
+此bot並無任何病毒及後門，如有疑慮，可自行編譯其原始碼。
+有任何bug或建議，歡迎使用github issue
+或私訊DC:I-love-minecraft#2437
+
+此bot為開源bot:https://github.com/Forever-Hate/McHateBot
+歡迎提供意見
+```
 ### 常見問題:
 ```
 Q:我常常不小心點擊黑窗，結果我的機器人就卡住了，怎麼辦?
