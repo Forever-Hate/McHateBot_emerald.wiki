@@ -65,7 +65,7 @@
 {
   "forward_ID":"XXX",                            訊息轉發的ID
 
-  "forward_DC_ID:"XXX",                          當轉發的ID不在線上時會發的DC_ID
+  "forward_DC_ID:"XXX",                          當轉發的ID不在線上時會發的DC_ID(請輸入數字ID)
 
   "waiting_for_tp_delayTime": 10000,             等待TP的毫秒數(1000 = 1秒)
 
@@ -106,8 +106,15 @@
   "afk_place": [""],                             掛機地點(請直接輸入公傳名稱)
                                                  如需新增地點，請輸入["公傳1","公傳2","公傳3"....]
                                                  (第1地點無法前往時，將會前往第2地點，以此類推...)
+  "enable_reply_msg": true,                      是否能夠回覆訊息(開:true 關:false)
 
-  "clear_reply_id_delay_time": 600000            多久清除私訊回覆的ID(1000 = 1秒)
+  "clear_reply_id_delay_time": 600000,           多久清除私訊回覆的ID(1000 = 1秒)
+
+  "enable_discord_bot": true,                    是否啟用DC機器人(開:true 關:false)
+  
+  "directly_send_msg_to_dc": false,              是否直接轉發訊息至DC(開:true 關:false)
+  
+  "bot_token": ""                                DC bot的token
 }
 如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入
 {
@@ -128,7 +135,11 @@
   "trade_content": [["",""],["",""]],
   "enable_afk_after_store": false,
   "afk_place": [""],
-  "clear_reply_id_delay_time": 600000
+  "enable_reply_msg": true,
+  "clear_reply_id_delay_time": 600000,
+  "enable_discord_bot": true,
+  "directly_send_msg_to_dc": false,
+  "bot_token": ""
 }
 ```
 ### 常見問題:
