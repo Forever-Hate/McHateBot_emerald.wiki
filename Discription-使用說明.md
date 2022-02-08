@@ -149,6 +149,25 @@
 2.登入後，按下右上角的[New Application]建立新的應用
 3.輸入想要的名稱後，按下建立
 4.左方欄位點選[bot]後，點選[新增bot]
+5.完成
+
+取得機器人的token:
+1.建立完成後，點選畫面token下方的複製即可取得
+
+邀請bot至伺服器:
+1.建立完bot後，切換至OAuth2--->URL Generator
+2.在SCOPES選單中，勾選bot
+3.複製下面的網址至網頁
+4.將bot邀請至指定伺服器
+5.完成
+
+使用:
+1.將"enable_discord_bot"設定為true
+2.將取得的token填入"bot_token"
+3.將要轉發的DC_ID填入
+4.記得要將bot邀請至1個伺服器中
+5.開啟[McHateBot]
+6.完成
 ```
 ### 常見問題:
 ```
