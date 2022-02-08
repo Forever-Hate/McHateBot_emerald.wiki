@@ -144,13 +144,11 @@
 ```
 ### DC機器人使用說明:
 ```
-此bot不能使用在任何商業用途上，否則未來將不再繼續更新。
-此bot並無任何病毒及後門，如有疑慮，可自行編譯其原始碼。
-有任何bug或建議，歡迎使用github issue
-或私訊DC:I-love-minecraft#2437
-
-此bot為開源bot:https://github.com/Forever-Hate/McHateBot
-歡迎提供意見
+建立機器人:
+1.首先進入此網站https://discord.com/developers/applications
+2.登入後，按下右上角的[New Application]建立新的應用
+3.輸入想要的名稱後，按下建立
+4.左方欄位點選[bot]後，點選[新增bot]
 ```
 ### 常見問題:
 ```
