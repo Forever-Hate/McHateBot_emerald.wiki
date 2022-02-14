@@ -28,7 +28,7 @@
 /m <BotID> cancelpay         取消下次的轉帳(僅限跨分流)
 /m <BotID> start             開始存綠寶石
 /m <BotID> stop              暫停存綠寶石
-/m <BotID> throw             丟棄非綠寶石垃圾
+/m <BotID> throw             丟棄垃圾
 /m <BotID> cmd <文字或指令>   透過bot發送訊息或指令
 /m <BotID> afk               使bot去特定公傳點掛機(支援礦車)[建議設置發車站]
                              (指令傳送後10秒後會去偵測半徑5格範圍裡的礦車)
