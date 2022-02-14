@@ -50,7 +50,7 @@
   "whitelist": ["指令白名單ID"]              指令白名單:能夠發送指令的ID 
                                             如需開給多人權限，請輸入["ID1","ID2","ID3"....]
 }
-如格式已經跑掉，請複製以下文字並覆蓋config.json裡的所有內容後，重新輸入
+如格式已經跑掉，請複製以下文字並覆蓋config.json裡的所有內容後，重新輸入(請連大括號一起複製)
 {
   "ip": "jp.mcfallout.net",                 
   "port": "25565",                          
@@ -116,7 +116,7 @@
   
   "bot_token": ""                                DC bot的token
 }
-如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入
+如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入(請連大括號一起複製)
 {
   "forward_ID": "XXX",
   "forward_DC_ID": "XXX",
