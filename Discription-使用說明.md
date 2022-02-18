@@ -65,7 +65,8 @@
 {
   "forward_ID":"XXX",                            訊息轉發的ID
 
-  "forward_DC_ID:"XXX",                          當轉發的ID不在線上時會發的DC_ID(請輸入數字ID)
+  "forward_DC_ID:"XXX",                          當轉發ID不在線上時會發的DC_ID(請輸入DC數字ID)[不是#後面的數字]
+                                                 還是不知道的，下面有說明
 
   "waiting_for_tp_delayTime": 10000,             等待TP的毫秒數(1000 = 1秒)
 
