@@ -63,18 +63,19 @@
 ### settings.json:
 ```
 {
-  "forward_ID":"XXX",                            訊息轉發的ID
+  "forward_ID":"XXX",                            訊息轉發的Minecraft ID
+                                                 [如需使用回覆訊息，一定要設定]
 
   "forward_DC_ID:"XXX",                          當轉發ID不在線上時會發的DC_ID(請輸入DC數字ID)[不是#後面的數字]
-                                                 還是不知道的，下面有說明(強烈建議要設定)
+                                                 [如需使用DC bot，一定要設定]
 
   "waiting_for_tp_delayTime": 10000,             等待TP的毫秒數(1000 = 1秒)
 
   "waiting_for_transfer_delayTime": 10000,       等待轉帳的毫秒數(1000 = 1秒)
 
-  "store_emerald_cycle_delayTime": 3000,         存綠寶石的循環時間(1000 = 1秒) 建議不要調太低，黑窗會報錯但還是可以正常運作
+  "store_emerald_cycle_delayTime": 3000,         存綠寶石的循環時間(1000 = 1秒)
 
-  "store_emerald_check_times": 10,               檢查是否有界伏盒，超過指定次數結束卸盒(建議不要調太低，可能會因為伺服器卡頓造成誤判)
+  "store_emerald_check_times": 10,               檢查是否有界伏盒，超過指定次數結束卸盒
 
   "enable_multiple_place_store": true,           是否啟用多點卸盒(開:true 關:false)
 
