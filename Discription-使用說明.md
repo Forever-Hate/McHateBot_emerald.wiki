@@ -91,9 +91,10 @@
   "trade_announce_cycleTime": "605000",          宣傳間隔時間(1000 = 1秒)
 
   "enable_trade_content_cycle": true,            是否啟用宣傳文字循環放送(開:true 關:false)
+                                                 使用前提:[開啟"enable_trade_announcement"] 
 
   "content_skip_count": "1",                     第1則訊息隔幾次放送1次，如需正常循環，請設定為"1"
-                                                 使用前提:[開啟宣傳循環放送] 
+                                                 使用前提:[開啟"enable_trade_content_cycle"] 
 
   "trade_content": [["",""],["",""]],            訊息內容(記得打上[$]) 
                                                  如需新增宣傳訊息，請輸入[["1-1","1-2"],["2-1","2-2"]......]
@@ -104,7 +105,7 @@
 
   "enable_afk_after_store": false,               是否啟用卸盒後去特定地點掛機(開:true 關:false)
 
-  "afk_place": [""],                             掛機地點(請直接輸入公傳名稱)
+  "afk_place": [""],                             掛機地點(請直接輸入公傳名稱)["ID1","ID2","ID3"...]
                                                  如需新增地點，請輸入["公傳1","公傳2","公傳3"....]
                                                  (第1地點無法前往時，將會前往第2地點，以此類推...)
 
@@ -116,6 +117,7 @@
   "enable_discord_bot": true,                    是否啟用DC機器人(開:true 關:false)
   
   "directly_send_msg_to_dc": false,              是否直接轉發訊息至DC(開:true 關:false)
+                                                 使用前提:[開啟"enable_reply_msg"跟"enable_disord_bot"]
   
   "bot_token": ""                                DC bot的token
 }
