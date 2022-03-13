@@ -66,7 +66,8 @@
   "forward_ID":"XXX",                            訊息轉發的Minecraft ID
                                                  [如需使用回覆訊息，一定要設定]
 
-  "forward_DC_ID:"XXX",                          當轉發ID不在線上時會發的DC_ID(請輸入DC數字ID)[不是#後面的數字]
+  "forward_DC_ID:"XXX",                          當轉發ID不在線上時會發的DC_ID
+                                                 (請輸入DC數字ID)[不是#後面的數字] 不知道的下面有說明
                                                  [如需使用DC bot，一定要設定]
 
   "waiting_for_tp_delayTime": 10000,             等待TP的毫秒數(1000 = 1秒)
