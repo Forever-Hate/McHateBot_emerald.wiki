@@ -22,42 +22,44 @@
 
 /tpa <BotID>                 將您傳送至bot旁邊
 /tpahere <BotID>             將bot傳送至您的所在位置
+/m <BotID> afk               使bot去特定地點掛機(支援礦車)[支援公傳點,home點]
+                             (指令傳送後10秒後會去偵測半徑5格範圍裡的礦車)
+/m <BotID> about             關於作者
+/m <BotID> cmd <文字或指令>   透過bot發送訊息或指令
+/m <BotID> cancelpay         取消下次的轉帳(僅限跨分流)
 /m <BotID> <money/coin>      查詢bot目前持有金額
+/m <BotID> exp               查詢bot目前獲得經驗
+/m <BotID> exit              關閉bot
+/m <BotID> help              獲取指令幫助
 /m <BotID> pay ID $          將bot身上的錢轉帳給指定ID
 /m <BotID> <payall/payAll>   將bot身上的所有錢轉帳給自己
-/m <BotID> cancelpay         取消下次的轉帳(僅限跨分流)
 /m <BotID> start             開始存綠寶石
+/m <BotID> switch            強制切換宣傳文字(將會破壞下一次完整循環)
 /m <BotID> stop              暫停存綠寶石
 /m <BotID> throw             丟棄垃圾
-/m <BotID> cmd <文字或指令>   透過bot發送訊息或指令
-/m <BotID> afk               使bot去特定公傳點掛機(支援礦車)[建議設置發車站]
-                             (指令傳送後10秒後會去偵測半徑5格範圍裡的礦車)
-/m <BotID> switch            強制切換宣傳文字(將會破壞下一次完整循環)
-/m <BotID> about             關於作者
-/m <BotID> help              獲取指令幫助
 /m <BotID> version           獲取當前版本號
-/m <BotID> exit              關閉bot
 ```
 ### config.json:
 ```
 注意:"雙引號"及"[]"和","缺一不可
 {
-  "ip": "jp.mcfallout.net",                  伺服器IP:
+  "ip": "jp.mcfallout.net",                 伺服器IP:
   "port": "25565",                           port:
-  "username": "Minecraft帳號",               Minecraft帳號:請覆蓋(Minecraft帳號)字樣，並填入您的電子郵件
-  "password": "Minecraft密碼",               Minecraft密碼:請覆蓋(Minecraft密碼)字樣，並填入您的密碼
+  "username": "留白",                        Minecraft帳號:如為mojang帳號，請填入帳號，不然保留原字樣即可
+  "password": "留白",                        Minecraft密碼:如為mojang帳號，請填入密碼，不然保留原字樣即可
   "auth": "microsoft",                      驗證方式:還沒轉移帳號就填"mojang"
-  "whitelist": ["指令白名單ID"]              指令白名單:能夠發送指令的ID 
-                                            如需開給多人權限，請輸入["ID1","ID2","ID3"....]
+  "language": "zh-tw",                      語言:
+  "whitelist": ["指令白名單ID"]              指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
 }
-如格式已經跑掉，請複製以下文字並覆蓋config.json裡的所有內容後，重新輸入(請連大括號一起複製)
+如格式已經跑掉，請複製以下文字並覆蓋config.json裡的所有內容後，重新輸入
 {
   "ip": "jp.mcfallout.net",                 
   "port": "25565",                          
-  "username": "Minecraft帳號",               
-  "password": "Minecraft密碼",               
-  "auth": "microsoft",                      
-  "whitelist": ["指令白名單ID"]             
+  "username": "留白",
+  "password": "留白",
+  "auth": "microsoft",
+  "language": "zh-tw",
+  "whitelist": ["白名單ID"]
 }
 ```
 ### settings.json:
@@ -66,27 +68,28 @@
   "forward_ID":"XXX",                            訊息轉發的Minecraft ID
                                                  [如需使用回覆訊息，一定要設定]
 
-  "forward_DC_ID:"XXX",                          當轉發ID不在線上時會發的DC_ID
-                                                 (請輸入DC數字ID)[不是#後面的數字] 不知道的下面有說明
+  "forward_DC_ID:"XXX",                          當轉發ID不在線上時會發的DC數字ID [不是#後面的數字] 不知道的下面有說明
                                                  [如需使用DC bot，一定要設定]
 
-  "waiting_for_tp_delayTime": 10000,             等待TP的毫秒數(1000 = 1秒)
-
-  "waiting_for_transfer_delayTime": 10000,       等待轉帳的毫秒數(1000 = 1秒)
-
-  "store_emerald_cycle_delayTime": 3000,         存綠寶石的循環時間(1000 = 1秒)
+  "store_emerald_cycle_delayTime": 1500,         存綠寶石的循環時間(1000 = 1秒)
 
   "store_emerald_check_times": 10,               檢查是否有界伏盒，超過指定次數結束卸盒
 
   "enable_multiple_place_store": true,           是否啟用多點卸盒(開:true 關:false)
 
-  "store_place": [""],                           卸盒地點(請直接輸入公傳名稱ID,ID_2,ID_3...)
-                                                 如需新增地點，請輸入["公傳1","公傳2","公傳3"....]
-                                                 (卸完盒自動前往下一地點，無法前往時，將會下一地點，以此類推...)
-       
-  "enable_payall_logs": true,                    是否紀錄轉帳全部金額的紀錄(開:true 關:false)
+  "store_place": [""],                           卸盒地點(支援使用home點,公傳點)
+                                                 home點格式:"分流 home點" ex: "64 h_1234"
+                                                 公傳點格式:"公傳點" ex: "XXX_2"
 
-  "enable_pay_logs": true,                       是否紀錄轉帳金額的紀錄(開:true 關:false)
+  "enable_afk_after_store": true,                是否啟用卸盒後去特定地點掛機(開:true 關:false)
+
+  "afk_place": [""],                             掛機地點(支援使用home點,公傳點)
+                                                 home點格式:"分流 home點" ex: "64 h_1234"
+                                                 公傳點格式:"公傳點" ex: "XXX_2"
+
+  "enable_pay_logs": true,                       是否紀錄轉帳金額(開:true 關:false)
+
+  "transfer_balance_delayTime": 20000,           轉帳處理時間(1000 = 1秒)
 
   "enable_trade_announcement": true,             是否啟用交易頻宣傳(開:true 關:false)
 
@@ -105,47 +108,66 @@
                                                     [["1-1",""]] ---> [["1-1"]]
                                                  還是看不懂DC #訊息發送說明 有更詳細的解說
 
-  "enable_afk_after_store": false,               是否啟用卸盒後去特定地點掛機(開:true 關:false)
-
-  "afk_place": [""],                             掛機地點(請直接輸入公傳名稱)["ID1","ID2","ID3"...]
-                                                 如需新增地點，請輸入["公傳1","公傳2","公傳3"....]
-                                                 (第1地點無法前往時，將會前往第2地點，以此類推...)
-
   "enable_reply_msg": true,                      是否能夠回覆訊息(開:true 關:false)
                                                  [關掉就能夠成為司令塔，對其他bot發送指令]
 
-  "clear_reply_id_delay_time": 600000,           多久清除私訊回覆的ID(1000 = 1秒)
-
-  "enable_discord_bot": true,                    是否啟用DC機器人(開:true 關:false)
+  "clear_reply_id_delay_time": 600000,           清除回覆訊息的ID(1000 = 1秒)
   
-  "directly_send_msg_to_dc": false,              是否直接轉發訊息至DC(開:true 關:false)
+  "enable_auto_reply": true,                     是否啟用自動回覆(開:true 關:false)
+                                                 使用前提:[開啟"enable_reply_msg"]              
+  
+  "auto_reply_week": "1-7",                      自動回覆週次
+  
+  "auto_reply_time": "00:00-08:00",              自動回覆時間(可跨日)(數字須補0)
+                                                 ex 23:00-08:00
+  
+  "auto_reply_content": "",                      自動回覆的訊息
+  
+  "enable_discord_bot": false,                   是否啟用DC機器人(開:true 關:false)
+  
+  "dc_cmd_prefix": "!",                          DC指令前綴詞(僅支援[cmd 指令])(可透過指令私訊bot自己來控制bot)
+  
+  "enable_send_msg_to_channel": false,           是否轉發訊息至DC頻道(開:true 關:false) (true:頻道 false:私訊)
+  
+  "directly_send_msg_to_dc": false,              是否直接轉發訊息至DC(不偵測轉發ID是否在線)(開:true 關:false)
                                                  使用前提:[開啟"enable_reply_msg"跟"enable_disord_bot"]
   
-  "bot_token": ""                                DC bot的token
+  "channel_ID": "",                              頻道ID(如需傳送至DC頻道，一定要設定)
+
+  "bot_token": ""                                DC bot的token(如需使用DC bot，一定要設定)
+}
 }
 如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入(請連大括號一起複製)
 {
-  "forward_ID": "XXX",
-  "forward_DC_ID": "XXX",
-  "waiting_for_tp_delayTime": 10000,
-  "waiting_for_transfer_delayTime": 10000,
-  "store_emerald_cycle_delayTime": 2500,
+  "forward_ID": "Minecraft ID",
+  "forward_DC_ID": "DC 數字ID",
+  "store_emerald_cycle_delayTime": 1500,
   "store_emerald_check_times": 10,
-  "enable_multiple_place_store": true,
+  "enable_multiple_place_store": false,
   "store_place": [""],
-  "enable_payall_logs": true,
-  "enable_pay_logs": true,
+  "enable_afk_after_store": true,
+  "afk_place": [""],
+  "enable_pay_logs": false,
+  "transfer_balance_delayTime": 20000,
   "enable_trade_announcement": false,
   "trade_announce_cycleTime": 605000,
   "enable_trade_content_cycle": true,
   "content_skip_count": 1,
-  "trade_content": [["",""],["",""]],
-  "enable_afk_after_store": false,
-  "afk_place": [""],
-  "enable_reply_msg": true,
+  "trade_content": [["",
+                     ""],
+		    ["",
+		     ""]],
+  "enable_reply_msg": false,
   "clear_reply_id_delay_time": 600000,
-  "enable_discord_bot": true,
-  "directly_send_msg_to_dc": false,
+  "enable_auto_reply": true,
+  "auto_reply_week": "1-7",
+  "auto_reply_time": "00:00-08:00",
+  "auto_reply_content": "",
+  "enable_discord_bot": false,
+  "dc_cmd_prefix": "!",
+  "enable_send_msg_to_channel": false,
+  "directly_send_msg_to_dc": true,
+  "channel_ID": "",
   "bot_token": ""
 }
 ```
@@ -165,14 +187,18 @@
   1.請先開啟DC開發者模式(使用者設定-->應用程式設定-->進階-->開啟開發者模式)
   2.對著自己按右鍵，點選[複製ID]，即可取得DC數字ID
 
-四.邀請bot至伺服器:
+四.取得頻道的數字ID:
+  1.請先開啟DC開發者模式(使用者設定-->應用程式設定-->進階-->開啟開發者模式)
+  2.對著文字頻道按右鍵，點選[複製ID]，即可取得頻道數字ID
+
+五.邀請bot至伺服器:
   1.建立完bot後，切換至OAuth2--->URL Generator
   2.在SCOPES選單中，勾選bot
   3.複製下面的網址至網頁
   4.將bot邀請至指定伺服器
   5.完成
 
-五.使用:
+六.使用:
   1.將"enable_discord_bot"設定為true
   2.將取得的token填入"bot_token"
   3.將要轉發的DC_ID填入
