@@ -34,8 +34,8 @@
 /m <BotID> pay ID $          將bot身上的錢轉帳給指定ID
 /m <BotID> <payall/payAll>   將bot身上的所有錢轉帳給自己
 /m <BotID> start             開始存綠寶石
+/m <BotID> stop              停止存綠寶石
 /m <BotID> switch            強制切換宣傳文字(將會破壞下一次完整循環)
-/m <BotID> stop              暫停存綠寶石
 /m <BotID> throw             丟棄垃圾
 /m <BotID> version           獲取當前版本號
 ```
@@ -228,7 +228,7 @@ A:那您可以確認一下帳號是否為成人帳戶，很大的機率不是成
 有任何bug或建議，歡迎使用github issue
 或私訊DC:I-love-minecraft#2437
 
-此bot為開源bot:https://github.com/Forever-Hate/McHateBot
+此bot為開源bot:https://github.com/Forever-Hate/McHateBot_emerald
 歡迎提供意見
 ```
-[回首頁](https://github.com/Forever-Hate/McHateBot/wiki)
+[回首頁](https://github.com/Forever-Hate/McHateBot_emerald/wiki)
