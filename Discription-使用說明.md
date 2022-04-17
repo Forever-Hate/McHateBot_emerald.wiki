@@ -45,8 +45,8 @@
 {
   "ip": "jp.mcfallout.net",                 伺服器IP:
   "port": "25565",                           port:
-  "username": "留白",                        Minecraft帳號:如為mojang帳號，請填入帳號，不然保留原字樣即可
-  "password": "留白",                        Minecraft密碼:如為mojang帳號，請填入密碼，不然保留原字樣即可
+  "username": "留白",                        Minecraft帳號:如為mojang帳號，請填入帳號，不然填入任意英數字即可
+  "password": "留白",                        Minecraft密碼:如為mojang帳號，請填入密碼，不然填入任意英數字即可
   "auth": "microsoft",                      驗證方式:還沒轉移帳號就填"mojang"
   "language": "zh-tw",                      語言:
   "whitelist": ["指令白名單ID"]              指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
