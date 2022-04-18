@@ -136,7 +136,6 @@
 
   "bot_token": ""                                DC bot的token(如需使用DC bot，一定要設定)
 }
-}
 如格式已經跑掉，請複製以下文字並覆蓋settings.json裡的所有內容後，重新輸入(請連大括號一起複製)
 {
   "forward_ID": "Minecraft ID",
