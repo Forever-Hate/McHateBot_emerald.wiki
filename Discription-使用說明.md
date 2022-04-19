@@ -6,7 +6,7 @@
 ```
 1.請先使用記事本軟體(notepad++或其他軟體)開啟[config.json]
 2.依照上面的指示依序填入對應的資料(如不會填寫，下面有詳細介紹，記得要存檔)
-3.開啟[McHateBot]
+3.並且設定完[settings.json]之後再開啟[McHateBot.exe]
 ----------------(以下microsoft認證須看)-------------------
 4.第1次啟動[McHateBot]時，會需要認證，所以開啟後前往https://www.microsoft.com/link並登入帳戶
 5.依照黑窗上面的認證碼輸入至網站
