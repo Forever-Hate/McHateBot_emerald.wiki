@@ -79,13 +79,13 @@
   "enable_multiple_place_store": true,           是否啟用多點卸盒(開:true 關:false)
 
   "store_place": [""],                           卸盒地點(支援使用home點,公傳點)
-                                                 home點格式:"分流 home點" ex: "64 h_1234"
+                                                 home點格式:"分流 home點名稱" ex: "64 raid"
                                                  公傳點格式:"公傳點" ex: "XXX_2"
 
   "enable_afk_after_store": true,                是否啟用卸盒後去特定地點掛機(開:true 關:false)
 
   "afk_place": [""],                             掛機地點(支援使用home點,公傳點)
-                                                 home點格式:"分流 home點" ex: "64 h_1234"
+                                                 home點格式:"分流 home點名稱" ex: "64 wool"
                                                  公傳點格式:"公傳點" ex: "XXX_2"
 
   "enable_pay_logs": true,                       是否紀錄轉帳金額(開:true 關:false)
