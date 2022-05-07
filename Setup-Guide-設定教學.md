@@ -49,7 +49,8 @@
   "password": "留白",                        Minecraft密碼:如為mojang帳號，請填入密碼，不然填入任意英數字即可
   "auth": "microsoft",                      驗證方式:還沒轉移帳號就填"mojang"
   "language": "zh-tw",                      語言:
-  "whitelist": ["指令白名單ID"]              指令白名單: 如需開給多人權限，請輸入["ID1","ID2","ID3"....]
+  "whitelist": ["指令白名單ID"]              指令白名單: 誰能夠操控此bot
+                                            如需開給多人權限，請輸入["ID1","ID2","ID3"....]
 }
 如格式已經跑掉，請複製以下文字並覆蓋config.json裡的所有內容後，重新輸入
 {
