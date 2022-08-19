@@ -31,9 +31,9 @@
 /m <BotID> exp               查詢bot目前獲得經驗
 /m <BotID> exit              關閉bot
 /m <BotID> help              獲取指令幫助
-/m <BotID> pay ID $          將bot身上的錢轉帳給指定ID
+/m <BotID> pay ID $ <理由>    將bot身上的錢轉帳給指定ID
 /m <BotID> <payall/payAll>   將bot身上的所有錢轉帳給自己
-/m <BotID> start             開始存綠寶石
+/m <BotID> start <地點編號>   開始存綠寶石(第一個地點請輸入0)
 /m <BotID> stop              停止存綠寶石
 /m <BotID> switch            強制切換宣傳文字(將會破壞下一次完整循環)
 /m <BotID> throw             丟棄垃圾
