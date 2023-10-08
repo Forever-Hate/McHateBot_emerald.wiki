@@ -63,51 +63,51 @@
 ### settings.json:
 ```
 {
-  "store_emerald_interval": 1.5,                 每次存綠寶石的間隔時間(以秒為單位)
+  "store_emerald_interval": 1.5,                                          每次存綠寶石的間隔時間(以秒為單位)
 
-  "store_emerald_check_times": 5,                檢查是否有界伏盒，超過指定次數結束卸盒
+  "store_emerald_check_times": 5,                                         檢查是否有界伏盒，超過指定次數結束卸盒
    
-  "enable_store_log":false,                      是否記錄存綠結果(true:啟用 false:不啟用)
+  "enable_store_log":false,                                               是否記錄存綠結果(true:啟用 false:不啟用)
   
-  "enable_auto_repair":true,                     是否自動修復(true:啟用 false:不啟用)(空盒、雜物等狀況)
+  "enable_auto_repair":true,                                              是否自動修復(true:啟用 false:不啟用)(空盒、雜物等狀況)
 
-  "enable_auto_send_store_report":false,         是否存綠結束時，自動發送存綠結果(true:啟用 false:不啟用)
+  "enable_auto_send_store_report":false,                                  是否存綠結束時，自動發送存綠結果(true:啟用 false:不啟用)
 
-  "enable_multiple_place_store": true,           是否啟用多點卸盒(開:true 關:false)
+  "enable_multiple_place_store": true,                                    是否啟用多點卸盒(開:true 關:false)
 
-  "store_place": [""],                           卸盒地點(支援使用home點,公傳點)
-                                                 home點格式:"分流-home點名稱" ex: "64-raid"
-                                                 公傳點格式:"公傳點" ex: "XXX_2"
+  "store_place": [""],                                                    卸盒地點(支援使用home點,公傳點)
+                                                                          home點格式:"分流-home點名稱" ex: "64-raid"
+                                                                          公傳點格式:"公傳點" ex: "XXX_2"
   
   --------------------------------------------------------------------------------------------------------------------------------
 
-  "enable_afk_after_store": true,                是否啟用卸盒後去特定地點掛機(開:true 關:false)
+  "enable_afk_after_store": true,                                         是否啟用卸盒後去特定地點掛機(開:true 關:false)
 
-  "afk_place": [""],                             掛機地點(支援使用home點,公傳點)
-                                                 home點格式:"分流-home點名稱" ex: "64-wool"
-                                                 公傳點格式:"公傳點" ex: "XXX_2"
+  "afk_place": [""],                                                      掛機地點(支援使用home點,公傳點)
+                                                                          home點格式:"分流-home點名稱" ex: "64-wool"
+                                                                          公傳點格式:"公傳點" ex: "XXX_2"
 
   --------------------------------------------------------------------------------------------------------------------------------
 
-  "enable_pay_logs": true,                       是否紀錄轉帳金額(開:true 關:false)
+  "enable_pay_logs": true,                                                 是否紀錄轉帳金額(開:true 關:false)
 
-  "transfer_interval": 15,                       轉帳處理時間(以秒為單位)
+  "transfer_interval": 15,                                                 轉帳處理時間(以秒為單位)
 
   -------------------------------------------------------------------------------------------------------------------------------- 
                                             
-  "enable_trade_announcement": false,            是否啟用交易頻道宣傳(true:啟用 false:不啟用)
+  "enable_trade_announcement": false,                                       是否啟用交易頻道宣傳(true:啟用 false:不啟用)
 
-  "trade_announce_cycleTime": 605,               宣傳間隔時間(以秒為單位)
+  "trade_announce_cycleTime": 605,                                          宣傳間隔時間(以秒為單位)
 
-  "enable_trade_content_cycle": true,            是否啟用宣傳訊息循環放送(true:啟用 false:不啟用)
-                                                 使用前提:["enable_trade_announcement":true] 
+  "enable_trade_content_cycle": true,                                       是否啟用宣傳訊息循環放送(true:啟用 false:不啟用)
+                                                                            使用前提:["enable_trade_announcement":true] 
 
-  "content_skip_count": 1,                       第1則訊息隔幾次放送1次，如需正常循環，請設定為1
-                                                 使用前提:["enable_trade_content_cycle":true]
+  "content_skip_count": 1,                                                  第1則訊息隔幾次放送1次，如需正常循環，請設定為1
+                                                                            使用前提:["enable_trade_content_cycle":true]
  
-  "trade_content": [["",""],["",""]],            訊息內容(記得打上前綴符號 !@$%) 
-                                                 如需新增宣傳訊息，請輸入:
-                                                 [["$/warp XXXXX 專業的花店","$/warp XXXXX 賣盒裝染料"],["$/warp XXXXX 收綠寶","$/warp XXXXX 賣村"]......]
+  "trade_content": [["",""],["",""]],                                       訊息內容(記得打上前綴符號 !@$%) 
+                                                                            如需新增宣傳訊息，請輸入:
+                                                                            [["$/warp XXXXX 專業的花店","$/warp XXXXX 賣盒裝染料"],["$/warp XXXXX 收綠寶","$/warp XXXXX 賣村"]......]
   --------------------------------------------------------------------------------------------------------------------------------
   "enable_reply_msg": false,                                                 是否能夠回覆訊息(開:true 關:false)
                                                                              [設為false即無法接收指令]
