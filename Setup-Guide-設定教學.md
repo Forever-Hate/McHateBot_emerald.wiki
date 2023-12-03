@@ -95,9 +95,9 @@
 
   -------------------------------------------------------------------------------------------------------------------------------- 
                                             
-  "enable_trade_announcement": false,                                       是否啟用交易頻道宣傳(true:啟用 false:不啟用)
+  "enable_trade_announce": false,                                           是否啟用交易頻道宣傳(true:啟用 false:不啟用)
 
-  "trade_announce_cycleTime": 605,                                          宣傳間隔時間(以秒為單位)
+  "trade_announce_interval": 605,                                           宣傳間隔時間(以秒為單位)
 
   "enable_trade_content_cycle": true,                                       是否啟用宣傳訊息循環放送(true:啟用 false:不啟用)
                                                                             使用前提:["enable_trade_announcement":true] 
@@ -115,7 +115,7 @@
   "forward_ID":"請填入要接收轉發訊息的minecraft玩家ID",                        訊息轉發對象的Minecraft ID
                                                                              [如"enable_reply_msg": true，則一定要設定]
 
-  "clear_reply_id_delay_time": 600,                                          清除回覆訊息的ID(以秒為單位)
+  "clear_reply_id_interval": 600,                                            清除回覆訊息的ID(以秒為單位)
 
   "enable_auto_reply": true,                                                 是否啟用自動回覆(開:true 關:false)
                                                                              使用前提:["enable_reply_msg":true]
